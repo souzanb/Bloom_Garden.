@@ -87,11 +87,11 @@ footer {
        display: block;
     }
 
+    
 
     #hamburger_checkbox:checked + nav {
         display: block;
    }
-
 }
 @media (max-width : 768px)  {
  nav {
